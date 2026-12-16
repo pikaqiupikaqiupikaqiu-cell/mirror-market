@@ -1,4 +1,7 @@
 # Mirror Market — Spot the Difference
+[![make.fun bounty](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/pikaqiupikaqiupikaqiu-cell/mirror-market/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/pikaqiupikaqiupikaqiu-cell/mirror-market/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400)
 
 A complete, original spot-the-difference game built for make.fun's
 "Make the best spot the difference game" bounty
